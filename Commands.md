@@ -1,0 +1,24 @@
+The following commands are available in HearthSpeak:
+
+_Unless otherwise noted, all numbered commands go from left to right and, if applicable, top to bottom._
+
+## In Game
+
++ "Play {num}" - Play a card in your hand onto the board.
++ "Card {num}" - Click on a card in your hand.
++ "Friendly {num}" - Click on a friendly card on the board, or alternatively play a card at a certain location. For example, if you have 3 creatures on the board, "Friendly 2" will click on the middle creature, or "Card {num}" followed by "Friendly 2" will play a card from your hand between your first and second creatures.
++ "Enemy {num}" - The same as the "Friendly" command, but with the enemy board.
++ "Champion" - Click on your hero.
++ "Power" - Click on your hero power.
++ "Face" - Click on the opposing hero.
++ "Hide Mouse" - Move the mouse to the edge of the screen.
++ "Concede Game" - Concede the game.
+
+## General
+
++ "Click" - Click the mouse at the current location.
++ "Escape" - Press the Escape button.
++ "Up [point] {num}" - Move the mouse cursor up by {num} * 100 pixels. Can also use point to indicate a more specific value. Note that you cannot use values higher than 9 (say "point 3 4" instead of "point thirty-four").
++ "Right [point] {num}" - Same as "Up" command, but moves the cursor right.
++ "Down [point] {num}" - Same as "Up" command, but moves the cursor down.
++ "Left [point] {num}" - Same as "Up" command, but moves the cursor left.
