@@ -22,3 +22,12 @@ _Unless otherwise noted, all numbered commands go from left to right and, if app
 + "Right [point] {num}" - Same as "Up" command, but moves the cursor right.
 + "Down [point] {num}" - Same as "Up" command, but moves the cursor down.
 + "Left [point] {num}" - Same as "Up" command, but moves the cursor left.
+
+## Menus
+
++ "Play Online" - Click the Play button in the main menu.
++ "Solo Adventures" - Click the Solo Adventures button in the main menu.
++ "The Arena" - Click the The Arena button in the main menu.
++ "Tavern Brawl" - Click the Tavern Brawl button in the main menu.
+
+## Deck Construction
