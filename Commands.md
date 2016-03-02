@@ -12,6 +12,7 @@ _Unless otherwise noted, all numbered commands go from left to right and, if app
 + "Power" - Click on your hero power.
 + "Face" - Click on the opposing hero.
 + "Hide Mouse" - Move the mouse to the edge of the screen.
++ "Center Mouse" - Move the mouse to the center of the screen.
 + "Concede Game" - Concede the game.
 
 ## General
