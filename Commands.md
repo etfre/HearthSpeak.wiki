@@ -34,10 +34,9 @@ _Unless otherwise noted, all numbered commands go from left to right and, if app
 + "Quest Log" - Click the Quest Log.
 + "Shop for cards" - Click the Shop.
 
-## Deck Construction
+## Deck Construction/Crafting
 
 + "Remove {num}" - Remove a card from a deck list.
-
-## Crafting
-
++ "Toggle {num}" - Click a class card type in the card book.
 + "Crafting" - Click the Crafting button from the deck construction screen.
++ "Create Card" - Click the Create Card button.
