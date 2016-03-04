@@ -11,8 +11,6 @@ _Unless otherwise noted, all numbered commands go from left to right and, if app
 + "Champion" - Click on your hero.
 + "Power" - Click on your hero power.
 + "Face" - Click on the opposing hero.
-+ "Hide Mouse" - Move the mouse to the edge of the screen.
-+ "Center Mouse" - Move the mouse to the center of the screen.
 + "Concede Game" - Concede the game.
 + "End Turn" - Click the End Turn button
 + "Mulligan {num}|confirm" - Click a card to mulligan and/or the confirm button. The latter commands can be chained together, e.g. "Mulligan 1 3 4 confirm".
@@ -20,6 +18,8 @@ _Unless otherwise noted, all numbered commands go from left to right and, if app
 ## General
 
 + "Click" - Click the mouse at the current location.
++ "Hide Mouse" - Move the mouse to the edge of the screen.
++ "Center Mouse" - Move the mouse to the center of the screen.
 + "Escape" - Press the Escape button.
 + "Up [point] {num}" - Move the mouse cursor up by {num} * 100 pixels. Can also use point to indicate a more specific value. Note that you cannot use values higher than 9 (say "point 3 4" instead of "point thirty-four").
 + "Right [point] {num}" - Same as "Up" command, but moves the cursor right.
