@@ -14,6 +14,8 @@ _Unless otherwise noted, all numbered commands go from left to right and, if app
 + "Hide Mouse" - Move the mouse to the edge of the screen.
 + "Center Mouse" - Move the mouse to the center of the screen.
 + "Concede Game" - Concede the game.
++ "End Turn" - Click the End Turn button
++ "Mulligan {num}|confirm" - Click a card to mulligan and/or the confirm button. The latter commands can be chained together, e.g. "Mulligan 1 3 4 confirm".
 
 ## General
 
@@ -40,3 +42,10 @@ _Unless otherwise noted, all numbered commands go from left to right and, if app
 + "Toggle {num}" - Click a class card type in the card book.
 + "Crafting" - Click the Crafting button from the deck construction screen.
 + "Create Card" - Click the Create Card button.
++ "Deck {num}" - Click a deck to modify.
++ "Select {num}" - Click a card to add to a deck or create/disenchant.
+
+## Other
+
++ "Choose {num}" - Choose a deck before playing.
+
