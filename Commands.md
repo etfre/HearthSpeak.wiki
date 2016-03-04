@@ -42,6 +42,9 @@ _Unless otherwise noted, all numbered commands go from left to right and, if app
 + "Toggle {num}" - Click a class card type in the card book.
 + "Crafting" - Click the Crafting button from the deck construction screen.
 + "Create Card" - Click the Create Card button.
++ "Disenchant Card" - Click the Disenchant Card button.
++ "Confirm Disenchant" - Click the Confirm Disenchant button.
++ "Cancel Disenchant" - Click the Cancel Disenchant button.
 + "Deck {num}" - Click a deck to modify.
 + "Select {num}" - Click a card to add to a deck or create/disenchant.
 
