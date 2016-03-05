@@ -6,7 +6,7 @@ _Unless otherwise noted, all numbered commands go from left to right and, if app
 
 + "Play {num}" - Play a card in your hand onto the board.
 + "Card {num}" - Click on a card in your hand.
-+ "Friendly {num}" - Click on a friendly card on the board, or alternatively play a card at a certain location. For example, if you have 3 creatures on the board, "Friendly 2" will click on the middle creature, or "Card {num}" followed by "Friendly 2" will play a card from your hand between your first and second creatures.
++ "Friendly {num}" - Click on a friendly card on the board, or alternatively play a card at a certain location. For example, if you have 3 creatures on the board, "Friendly 2" will click on the middle creature, or "Card 3" followed by "Friendly 2" will play the third card from your hand between your first and second creatures.
 + "Enemy {num}" - The same as the "Friendly" command, but with the enemy board.
 + "Champion" - Click on your hero.
 + "Power" - Click on your hero power.
