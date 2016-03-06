@@ -14,7 +14,8 @@ _Unless otherwise noted, all numbered commands go from left to right and, if app
 + "Concede Game" - Concede the game.
 + "End Turn" - Click the End Turn button
 + "Mulligan {num}|confirm" - Click a card to mulligan and/or the confirm button. The latter commands can be chained together, e.g. "Mulligan 1 3 4 confirm".
-
++ "Thank you|Well played|Greetings|Sorry|Oops|Threaten|Good game" - Click an emote.
+     
 ## General
 
 + "Click" - Click the mouse at the current location.
@@ -47,8 +48,12 @@ _Unless otherwise noted, all numbered commands go from left to right and, if app
 + "Cancel Disenchant" - Click the Cancel Disenchant button.
 + "Deck {num}" - Click a deck to modify.
 + "Select {num}" - Click a card to add to a deck or create/disenchant.
++ "Show Only Golden Cards" - Click the Show Only Golden Cards checkbox.
++ "Show Uncraftable Cards" - Click the Show Uncraftable Cards checkbox.
++ "Flip Next" - Flip to the next page in the card book.
++ "Flip Back" - Flip to the previous page in the card book.
 
 ## Other
 
 + "Choose {num}" - Choose a deck before playing.
-
++ "X Marks the Spot" - In the "Open Packs" screen, open a pack, click all five cards and then click the confirm button in the middle.
